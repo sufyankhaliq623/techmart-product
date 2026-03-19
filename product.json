@@ -1,0 +1,102 @@
+[
+  {
+    "title": "Smart Watch Pro X",
+    "description": "Advanced fitness smartwatch with heart rate & notifications.",
+    "price": 6999,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/smartwatch1.jpg"
+    ],
+    "category": "tech",
+    "link": "https://your-affiliate-link.com/watch"
+  },
+  {
+    "title": "Wireless Earbuds HD",
+    "description": "Crystal clear sound with long battery backup.",
+    "price": 3499,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/earbuds1.jpg"
+    ],
+    "category": "tech",
+    "link": "https://your-affiliate-link.com/earbuds"
+  },
+  {
+    "title": "Gaming Mouse RGB",
+    "description": "High speed gaming mouse with RGB lighting.",
+    "price": 1999,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/mouse.jpg"
+    ],
+    "category": "gaming",
+    "link": "https://your-affiliate-link.com/mouse"
+  },
+  {
+    "title": "Men Casual Jacket",
+    "description": "Stylish winter jacket for daily wear.",
+    "price": 4599,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/jacket1.jpg"
+    ],
+    "category": "fashion",
+    "link": "https://your-affiliate-link.com/jacket"
+  },
+  {
+    "title": "Women Sneakers",
+    "description": "Comfortable and trendy sneakers.",
+    "price": 3999,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/sneakers1.jpg"
+    ],
+    "category": "fashion",
+    "link": "https://your-affiliate-link.com/shoes"
+  },
+  {
+    "title": "Organic Face Cream",
+    "description": "Natural skincare cream for glowing skin.",
+    "price": 1299,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/facecream.jpg"
+    ],
+    "category": "beauty",
+    "link": "https://your-affiliate-link.com/cream"
+  },
+  {
+    "title": "Luxury Perfume",
+    "description": "Long lasting premium fragrance.",
+    "price": 2499,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/perfume.jpg"
+    ],
+    "category": "beauty",
+    "link": "https://your-affiliate-link.com/perfume"
+  },
+  {
+    "title": "LED Desk Lamp",
+    "description": "Modern LED lamp for study and work.",
+    "price": 1899,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/lamp.jpg"
+    ],
+    "category": "home",
+    "link": "https://your-affiliate-link.com/lamp"
+  },
+  {
+    "title": "Kitchen Organizer Rack",
+    "description": "Keep your kitchen clean and organized.",
+    "price": 1599,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/rack.jpg"
+    ],
+    "category": "home",
+    "link": "https://your-affiliate-link.com/rack"
+  },
+  {
+    "title": "Car Mobile Holder",
+    "description": "Strong grip mobile holder for car dashboard.",
+    "price": 999,
+    "images": [
+      "https://res.cloudinary.com/demo/image/upload/v1680000000/holder.jpg"
+    ],
+    "category": "automobile",
+    "link": "https://your-affiliate-link.com/holder"
+  }
+]
